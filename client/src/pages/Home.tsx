@@ -369,6 +369,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* DESENVOLVIMENTO */}
+      <section id="dev" className="bg-[color:var(--paper)] py-24 md:py-32">
+        <div className="container">
+          <a
+            href="https://portfolio-mariana-self.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="reveal group grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16"
+          >
+            <div>
+              <h2 className="text-[clamp(40px,5.5vw,72px)] font-black leading-[0.95] tracking-[-0.04em]">
+                Também <span className="font-serif-i font-normal text-[color:var(--coral)]">programo</span>
+              </h2>
+              <p className="mt-6 text-lg leading-relaxed text-[color:var(--ink-soft)]">
+                Sou desenvolvedora full stack júnior: crio sites e sistemas com React, TypeScript e Firebase. Os projetos de código estão no meu portfólio de desenvolvimento.
+              </p>
+              <span className="mt-8 inline-flex items-center gap-2 rounded-full bg-[color:var(--ink)] px-6 py-3 text-sm font-bold text-white">
+                Ver portfólio de dev <ArrowUpRight className="h-4 w-4" />
+              </span>
+            </div>
+            <div className="overflow-hidden rounded-[24px] border border-black/10 shadow-[0_30px_60px_-20px_rgba(43,26,32,0.35)]">
+              <img src="img/portfolio-dev.webp" alt="Página inicial do portfólio de desenvolvimento de Mariana" loading="lazy" className="block w-full transition-transform duration-700 group-hover:scale-[1.03]" />
+            </div>
+          </a>
+        </div>
+      </section>
+
       {/* CONTATO */}
       <section id="contato" className="relative overflow-hidden bg-[color:var(--coral)] py-24 text-white md:py-32">
         <span aria-hidden className="absolute -right-20 -top-20 text-[360px] leading-none opacity-10">✺</span>
