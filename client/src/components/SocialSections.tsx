@@ -105,7 +105,7 @@ const SETS = {
   feriado: { title:'Padaria Trigal · Carnaval', sub:'Aviso de feriado', av:'img/novos/feriado-1.webp', cover:{bg:'#F6C445',fg:'#4A2A14',ac:'#E8573B',name:'Carnaval na Trigal'}, tag:'post',
     desc:'Aviso de feriado com clima de festa: as datas de fechamento em destaque e o retorno com dia e hora, para ninguém dar viagem perdida.',
     items:[{src:'img/novos/feriado-1.webp', cap:'Fechados de 14 a 17/02, voltamos quarta às 6h', alt:'Post de Carnaval da Padaria Trigal'}] },
-  oficinas: { title:'Casa Cultura Rio Negro · Oficinas', sub:'Série · 4 posts', av:'img/novos/oficinas-1.webp', cover:{bg:'#C8693F',fg:'#F3E7D3',ac:'#1F3D33',name:'Oficinas de férias'}, tag:'serie',
+  oficinas: { title:'Casa Cultura Rio Negro · Oficinas', sub:'Série · 4 posts', av:'img/novos/oficinas-1.webp', cover:{bg:'#A44F2B',fg:'#F3E7D3',ac:'#1F3D33',name:'Oficinas de férias'}, tag:'serie',
     desc:'Série para divulgar as oficinas de férias: uma cor por oficina e as informações sempre na mesma ordem (professor, datas, horário, local e vagas).',
     items: ['Cerâmica','Fotografia no celular','Escrita criativa','Serigrafia'].map((c,i)=>({src:`img/novos/oficinas-${i+1}.webp`, cap:`Oficina de ${c}`, alt:`Post da oficina de ${c}`})) },
   sonora: { title:'Festival Sonora 2026', sub:'Cartaz e crachá', av:'img/novos/sonora-1.webp', cover:{bg:'#0B0B12',fg:'#ffffff',ac:'#FF2E88',name:'Sonora 2026'}, tag:'evento',

@@ -336,7 +336,7 @@ export default function Home() {
               return (
                 <li key={t} className="relative w-[220px] shrink-0 snap-start">
                   <div className={`h-full rounded-[22px] p-5 ${human ? "bg-[color:var(--coral)] text-white" : "bg-white"}`}>
-                    <p className="font-mono text-[11px] font-bold opacity-60">{String(i + 1).padStart(2, "0")}</p>
+                    <p className="font-mono text-[11px] font-bold opacity-80">{String(i + 1).padStart(2, "0")}</p>
                     <h3 className="mt-2 text-lg font-black leading-tight">{t}</h3>
                     <p className="mt-2 text-[14px] opacity-80">{d}</p>
                   </div>
