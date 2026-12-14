@@ -2,13 +2,13 @@ import { useEffect, useState } from "react";
 import { X } from "lucide-react";
 
 // Feeds de marca: 9 posts cada, com o produto renderizado em 3D.
-type FeedData = { id: string; dir: string; name: string; handle: string; bio: string; accent: string; avatarBg: string; avatarInk: string; avatarFont: string;
+type FeedData = { id: string; dir: string; name: string; handle: string; bio: string; accent: string; ink: string; avatarBg: string; avatarInk: string; avatarFont: string;
   title: [string, string]; desc: string; posts: string[] };
 export const FEEDS: FeedData[] = [
-  { id: "feed", dir: "tango", name: "TANGÔ", handle: "tango.bebidas", bio: "Refrigerante de tangerina com gás · zero açúcar 🍊", accent: "#FF7A1A", avatarBg: "#0F4C45", avatarInk: "#FFF2DE", avatarFont: "'Anton',Impact,sans-serif",
+  { id: "feed", dir: "tango", name: "TANGÔ", handle: "tango.bebidas", bio: "Refrigerante de tangerina com gás · zero açúcar 🍊", accent: "#FF7A1A", ink: "#A84800", avatarBg: "#0F4C45", avatarInk: "#FFF2DE", avatarFont: "'Anton',Impact,sans-serif",
     title: ["Um feed que", "dá sede"], desc: "Nove posts para o lançamento da TANGÔ, um refrigerante de tangerina: xadrez, tipografia gigante, jogo da velha, selo e cartela Pantone, com a lata gelada e coberta de gotas em todas as peças.",
     posts: ["Lata em destaque sobre xadrez verde e creme", "Gelaaada: tipografia esticada", "Jogo da velha com latas e tangerina", "Você merece: balões de conversa", "Todo dia é dia de TANGÔ", "Cítrico por fora, doce por dentro", "Gelado, cítrico e com gás", "Pantone Tangerina Tangô", "Muuuito refrescante"] },
-  { id: "feed-bruma", dir: "bruma", name: "bruma", handle: "bruma.cafe", bio: "Café gelado em camadas · 300 e 500 ml ☕🧊", accent: "#C8813A", avatarBg: "#3A2216", avatarInk: "#FBF0DF", avatarFont: "Fraunces,serif",
+  { id: "feed-bruma", dir: "bruma", name: "bruma", handle: "bruma.cafe", bio: "Café gelado em camadas · 300 e 500 ml ☕🧊", accent: "#C8813A", ink: "#8A5420", avatarBg: "#3A2216", avatarInk: "#FBF0DF", avatarFont: "Fraunces,serif",
     title: ["Um feed que", "dá vontade"], desc: "Nove posts para a BRUMA, um café gelado em camadas: listras, letras repetidas, os dois tamanhos lado a lado, as camadas da bebida e um mascote, sempre com o copo gelado, de tampa bolha e canudo listrado.",
     posts: ["Tem dias que pedem um gelado", "Qual é o tamanho da sua vontade?", "Vamos dividir um gelado?", "Gelado, gelado, gelado", "Mascote: bom dia, gelado!", "O gelado tem camadas", "Dois tamanhos, o mesmo gelo", "Quero, quero, quero", "Tem dias que só um gelado resolve"] },
 ];
@@ -33,7 +33,7 @@ export default function TangoFeed({ f }: { f: FeedData }) {
       <div className="container grid gap-12 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start">
         <div className="lg:sticky lg:top-28">
           <h2 className="text-[clamp(40px,5vw,68px)] font-black leading-[0.95] tracking-[-0.04em]">
-            {f.title[0]} <span className="font-serif-i font-normal" style={{ color: f.accent }}>{f.title[1]}</span>
+            {f.title[0]} <span className="font-serif-i font-normal" style={{ color: f.ink }}>{f.title[1]}</span>
           </h2>
           <p className="mt-5 max-w-md text-[color:var(--ink-soft)]">
             {f.desc}
