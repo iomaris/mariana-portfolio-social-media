@@ -353,7 +353,7 @@ export default function Home() {
         <div className="container grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <figure className="reveal relative mx-auto w-full max-w-sm">
             <div className="absolute -inset-3 -rotate-3 rounded-[32px] bg-[color:var(--lilac)]" />
-            <img src="images/foto-mariana.webp" alt="Foto de Mariana Cardoso de blazer preto" className="relative w-full rounded-[28px] object-cover" />
+            <img src="images/foto-mariana.webp" loading="lazy" decoding="async" alt="Foto de Mariana Cardoso de blazer preto" className="relative w-full rounded-[28px] object-cover" />
           </figure>
           <div className="reveal">
             <h2 className="text-[clamp(44px,6vw,80px)] font-black leading-[0.95] tracking-[-0.04em]">
