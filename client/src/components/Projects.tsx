@@ -135,11 +135,11 @@ const FlowMark = ({ c = "#3D5AFE", c2 = "#FFFFFF", s = 48 }: { c?: string; c2?: 
 
 // logotipo completo (símbolo + nome) de cada marca, em qualquer combinação de cor
 const WORD: Record<string, { text: string; style: React.CSSProperties }> = {
-  origem: { text: "ORIGEM", style: { fontFamily: "Fraunces, serif", fontWeight: 600, letterSpacing: "0.08em" } },
+  origem: { text: "ORIGEM", style: { fontFamily: "'Fraunces Variable', Fraunces, serif", fontWeight: 600, letterSpacing: "0.08em" } },
   viva: { text: "viva", style: { fontWeight: 900, letterSpacing: "-0.04em" } },
   lumiere: { text: "Lumière", style: { fontFamily: "'Instrument Serif', serif", fontStyle: "italic" } },
   flow: { text: "flow", style: { fontWeight: 900, letterSpacing: "-0.04em" } },
-  nexo: { text: "ATELIÊ NEXO", style: { fontFamily: "Fraunces, serif", fontWeight: 600, letterSpacing: "0.12em" } },
+  nexo: { text: "ATELIÊ NEXO", style: { fontFamily: "'Fraunces Variable', Fraunces, serif", fontWeight: 600, letterSpacing: "0.12em" } },
 };
 function BrandMark({ id, c, c2, s }: { id: string; c: string; c2: string; s: number }) {
   if (id === "origem") return <OrigemMark c={c} s={s} />;
@@ -206,7 +206,7 @@ export function Projector() {
 
       <div className="relative">
         <div className="relative z-10 aspect-[16/10] overflow-hidden rounded-2xl shadow-[0_40px_80px_-30px_rgba(24,24,24,0.45)] ring-1 ring-black/5">
-          <img key={p.id} src={src(IMG[p.id].shots[0][0])} alt={IMG[p.id].shots[0][1]} className="projector-in h-full w-full object-cover" />
+          <img key={p.id} src={src(IMG[p.id].shots[0][0])} alt={IMG[p.id].shots[0][1]} loading="lazy" decoding="async" className="projector-in h-full w-full object-cover" />
           <span className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_20%_100%,rgba(255,255,255,0.35),transparent_55%)]" />
         </div>
       </div>
@@ -308,12 +308,12 @@ export function CaseStudy() {
 
       <div className="mx-auto max-w-6xl px-5 pb-24 sm:px-10">
         <header className="pt-8 pb-12">
-          <h2 className="mt-2 text-[clamp(52px,9vw,120px)] font-black leading-[0.9] tracking-[-0.05em]" style={p.type[0] === "Mulish" ? undefined : { fontFamily: `${p.type[0]}, serif`, fontWeight: 600 }}>{p.name}</h2>
+          <h2 className="mt-2 text-[clamp(52px,9vw,120px)] font-black leading-[0.9] tracking-[-0.05em]" style={p.type[0] === "Mulish" ? undefined : { fontFamily: `'${p.type[0]} Variable', '${p.type[0]}', serif`, fontWeight: 600 }}>{p.name}</h2>
           <p className="mt-4 max-w-2xl text-xl leading-snug opacity-80">{p.line}</p>
           <p className="mt-3 text-sm opacity-60">Segmento: {p.segment}</p>
         </header>
 
-        <img src={src(img.shots[0][0])} alt={img.shots[0][1]} className="aspect-[3/2] w-full rounded-3xl object-cover shadow-[0_40px_80px_-30px_rgba(0,0,0,0.35)]" />
+        <img src={src(img.shots[0][0])} alt={img.shots[0][1]} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-3xl object-cover shadow-[0_40px_80px_-30px_rgba(0,0,0,0.35)]" />
 
         <div className="mt-12">
           <Block n="02" title="O desafio"><p>{p.challenge}</p></Block>
@@ -342,7 +342,7 @@ export function CaseStudy() {
               </div>
               <div>
                 <p className="font-mono text-[11px] font-bold tracking-[0.18em] opacity-60">TIPOGRAFIA</p>
-                <p className="mt-3 text-5xl leading-none" style={{ fontFamily: `${p.type[0]}, serif`, fontWeight: p.type[0] === "Mulish" ? 900 : 500 }}>Aa</p>
+                <p className="mt-3 text-5xl leading-none" style={{ fontFamily: `'${p.type[0]} Variable', '${p.type[0]}', serif`, fontWeight: p.type[0] === "Mulish" ? 900 : 500 }}>Aa</p>
                 <p className="mt-2 text-sm">Títulos: <b>{p.type[0]}</b></p>
                 <p className="text-sm">Textos: <b>{p.type[1]}</b></p>
               </div>

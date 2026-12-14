@@ -58,7 +58,7 @@ export default function Character({ children }: { children?: React.ReactNode }) 
 
   return (
     <div ref={wrapRef} className="relative h-full origin-bottom transition-transform duration-500 ease-out" style={{ aspectRatio: `${CHAR.W} / ${CHAR.H}` }}>
-      <img src="images/char/mariana-3d.webp" alt="Personagem 3D da Mariana segurando um notebook" className="h-full w-full select-none" draggable={false} />
+      <img src="images/char/mariana-3d.webp" fetchPriority="high" alt="Personagem 3D da Mariana segurando um notebook" className="h-full w-full select-none" draggable={false} />
       {EYES.map((eye, i) => {
         const [x, y, w, h] = eye.box;
         const [ix, iy, s] = eye.iris;

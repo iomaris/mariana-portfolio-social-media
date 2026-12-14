@@ -54,7 +54,7 @@ export default function TangoFeed({ f }: { f: FeedData }) {
           <div className="mt-5 grid grid-cols-3 gap-[3px] overflow-hidden rounded-xl">
             {POSTS.map((alt, i) => (
               <button key={i} type="button" onClick={() => setOpen(i)} className="group relative aspect-[4/5] overflow-hidden" style={{ background: f.accent }} aria-label={`Abrir post: ${alt}`}>
-                <img src={src(i)} alt={alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                <img src={src(i)} srcSet={`${src(i).replace(".webp", "-sm.webp")} 480w, ${src(i)} 895w`} sizes="(min-width: 1024px) 240px, 34vw" alt={alt} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
               </button>
             ))}
           </div>

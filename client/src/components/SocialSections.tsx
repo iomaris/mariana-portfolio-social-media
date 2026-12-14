@@ -20,7 +20,7 @@ const HTML = String.raw`
         <div class="phone-col rv" style="--d:120ms">
           <p class="note n-left">o perfil real,<br>hoje<svg width="90" height="40" viewBox="0 0 90 40"><path d="M4 6 C 30 4, 60 14, 84 34 M84 34 l-10 -2 M84 34 l-2 -10"/></svg></p>
           <div class="phone" id="phoneMag">
-            <div class="screen" role="region" aria-label="Perfil real da MAG no Instagram" tabindex="0"><img src="img/mag/perfil-real.webp" alt="Print do perfil @magpecaseservicos no Instagram: 176 posts, 305 seguidores, destaques Sobre a MAG, Localização e Contato, e posts de Dia dos Pais, troca de filtros, nova marca, Boas Festas, Dia do Cliente e Independência"></div>
+            <div class="screen" role="region" aria-label="Perfil real da MAG no Instagram" tabindex="0"><img src="img/mag/perfil-real.webp" loading="lazy" decoding="async" alt="Print do perfil @magpecaseservicos no Instagram: 176 posts, 305 seguidores, destaques Sobre a MAG, Localização e Contato, e posts de Dia dos Pais, troca de filtros, nova marca, Boas Festas, Dia do Cliente e Independência"></div>
           </div>
         </div>
       </div>
@@ -126,7 +126,7 @@ const el = (h) => { const t = document.createElement('template'); t.innerHTML = 
 
 
 const strip = document.getElementById('magStrip');
-SETS.magProdutos.items.forEach((it,i) => strip.append(el(`<button type="button" data-set="magProdutos" data-i="${i}" data-cursor="Abrir"><img src="${it.src}" alt="${it.alt}" loading="lazy"></button>`)));
+SETS.magProdutos.items.forEach((it,i) => strip.append(el(`<button type="button" data-set="magProdutos" data-i="${i}" data-cursor="Abrir"><img src="${it.src}" srcset="${it.src.replace('.webp','-sm.webp')} 480w, ${it.src} 900w" sizes="240px" alt="${it.alt}" loading="lazy" decoding="async"></button>`)));
 
 const works = document.getElementById('works');
 const card = (k, dup) => { const s = SETS[k], c = s.cover, n = s.items.length;
